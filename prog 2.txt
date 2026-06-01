@@ -1,0 +1,12 @@
+git init
+Initializes a new Git repository.
+git status
+Displays the status of files in the repository.
+git add .
+Adds all files to the staging area.
+git commit -m "First commit"
+Saves the changes to the local repository.
+git branch -M main
+git remote add origin https://github.com/username/repositoryname.git
+git push -u origin main
+Pushes the project to GitHub.
